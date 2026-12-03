@@ -12,7 +12,7 @@ NC='\033[0m' # No Color
 
 # Default repository name
 REPO_NAME="${1:-moodle-docker}"
-ORG="netresearch"
+ORG="lufox-digital"
 REPO_URL="git@github.com:${ORG}/${REPO_NAME}.git"
 
 echo -e "${GREEN}=== Moodle Docker Stack - GitHub Push Helper ===${NC}\n"
