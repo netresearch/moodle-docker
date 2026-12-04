@@ -3,8 +3,8 @@
 
 FROM php:8.4-fpm-alpine
 
-LABEL maintainer="Netresearch DTT GmbH"
-LABEL org.opencontainers.image.source="https://github.com/netresearch/moodle-docker"
+LABEL maintainer="Lufox Digital GmbH"
+LABEL org.opencontainers.image.source="https://github.com/lufox-digital/moodle-docker"
 LABEL description="Moodle 5.x PHP-FPM runtime"
 
 # Build dependencies (removed after compile)

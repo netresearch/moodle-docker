@@ -49,7 +49,7 @@ function "image_labels" {
   result = {
     "org.opencontainers.image.title"       = title
     "org.opencontainers.image.description" = description
-    "org.opencontainers.image.vendor"      = "Netresearch DTT GmbH"
+    "org.opencontainers.image.vendor"      = "Lufox Digital GmbH"
     "org.opencontainers.image.source"      = "https://github.com/${REPO}"
     "org.opencontainers.image.licenses"    = "MIT"
     "org.opencontainers.image.revision"    = GIT_SHA

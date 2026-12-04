@@ -22,7 +22,7 @@ docker compose version
 ### 1. Clone this repository
 
 ```bash
-git clone https://github.com/netresearch/moodle-docker.git
+git clone https://github.com/lufox-digital/moodle-docker.git
 cd moodle-docker
 ```
 
