@@ -17,7 +17,7 @@ variable "REGISTRY" {
 }
 
 variable "REPO" {
-  default = "netresearch/moodle-docker"
+  default = "lufox-digital/moodle-docker"
 }
 
 # Branch name, or pr-<number> on a pull request.
