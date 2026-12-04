@@ -43,8 +43,8 @@ RUN NGINX_VERSION=$(nginx -v 2>&1 | sed 's/.*nginx\///' ) && \
 # =============================================================================
 FROM nginx:1.31-alpine
 
-LABEL maintainer="Netresearch DTT GmbH"
-LABEL org.opencontainers.image.source="https://github.com/netresearch/moodle-docker"
+LABEL maintainer="Lufox Digital GmbH"
+LABEL org.opencontainers.image.source="https://github.com/lufox-digital/moodle-docker"
 LABEL description="nginx with Brotli, HTTP/2, and HTTP/3 for Moodle 5.x"
 
 # Install runtime dependencies

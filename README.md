@@ -1,6 +1,6 @@
 # Moodle Docker Stack
 
-[![Docker Build](https://github.com/netresearch/moodle-docker/actions/workflows/docker-build.yml/badge.svg)](https://github.com/netresearch/moodle-docker/actions/workflows/docker-build.yml)
+[![Docker Build](https://github.com/lufox-digital/moodle-docker/actions/workflows/docker-build.yml/badge.svg)](https://github.com/lufox-digital/moodle-docker/actions/workflows/docker-build.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 Production-ready Docker Compose stack for the Moodle LMS with PHP-FPM, nginx,
@@ -69,7 +69,7 @@ flowchart LR
 ### 1. Clone this Repository
 
 ```bash
-git clone https://github.com/netresearch/moodle-docker.git
+git clone https://github.com/lufox-digital/moodle-docker.git
 cd moodle-docker
 ```
 
